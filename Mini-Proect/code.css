@@ -1,1 +1,142 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #f4f4f4;
+    color: #333;
+}
+
+header {
+    background: #172b4d;
+    color: white;
+    padding: 20px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+}
+
+nav a:hover {
+    color: orange;
+}
+
+.home {
+    background: #dce8f0;
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.home h1 {
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+
+.home p {
+    font-size: 20px;
+}
+
+.btn {
+    display: inline-block;
+    background: #e67e22;
+    color: white;
+    padding: 12px 25px;
+    margin-top: 20px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+section {
+    padding: 50px 7%;
+    text-align: center;
+}
+
+section h2 {
+    margin-bottom: 30px;
+    color: #172b4d;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.card {
+    background: white;
+    width: 220px;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px #bbb;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+}
+
+.card img {
+    width: 130px;
+    height: 170px;
+    object-fit: contain;
+}
+
+.card h3 {
+    margin: 15px 0;
+}
+
+.card p {
+    color: #e67e22;
+    font-weight: bold;
+}
+
+.card a {
+    display: inline-block;
+    background: #172b4d;
+    color: white;
+    padding: 10px 20px;
+    margin-top: 15px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+#about, #contact {
+    background: #e5edf2;
+    line-height: 1.8;
+}
+
+footer {
+    background: #172b4d;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav a {
+        margin: 5px;
+    }
+
+    .home h1 {
+        font-size: 28px;
+    }
+}
 
